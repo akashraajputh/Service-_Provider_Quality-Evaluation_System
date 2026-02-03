@@ -1,6 +1,4 @@
--- Service Provider Quality Evaluation System (SPQES) SQL Schema
 
--- Table to store service provider information
 CREATE TABLE providers (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     name VARCHAR(255) NOT NULL,
@@ -9,7 +7,7 @@ CREATE TABLE providers (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Table to store evaluation inputs for each provider
+ 
 CREATE TABLE evaluations (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     provider_id INTEGER NOT NULL,
@@ -24,12 +22,12 @@ CREATE TABLE evaluations (
     FOREIGN KEY (provider_id) REFERENCES providers(id) ON DELETE CASCADE
 );
 
--- Index for faster queries on provider evaluations
+ 
 CREATE INDEX idx_provider_evaluations ON evaluations(provider_id, evaluated_at);
 
--- Sample data insertion
+ 
 INSERT INTO providers (name, email) VALUES
-('John Doe', 'john.doe@example.com'),
+('Akash kumar', 'Akash.doe@example.com'),
 ('Jane Smith', 'jane.smith@example.com');
 
 INSERT INTO evaluations (provider_id, years_experience, completed_projects, skill_level, client_rating, profile_completeness, quality_score, quality_category) VALUES
