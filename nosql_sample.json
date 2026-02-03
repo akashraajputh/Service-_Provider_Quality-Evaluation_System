@@ -1,0 +1,41 @@
+{
+  "evaluation_id": 1,
+  "provider_id": 1,
+  "input_data": {
+    "years_experience": 5,
+    "completed_projects": 20,
+    "skill_level": "Advanced",
+    "client_rating": 4.5,
+    "profile_completeness": 90
+  },
+  "results": {
+    "quality_score": 85.5,
+    "quality_category": "High",
+    "score_breakdown": {
+      "experience_score": 25.0,
+      "projects_score": 20.0,
+      "skill_score": 20.0,
+      "rating_score": 18.0,
+      "completeness_score": 9.0
+    },
+    "explanations": {
+      "experience": "5 years experience: Scored 25/25 (100% of max)",
+      "projects": "20 completed projects: Scored 20/25 (80% of max)",
+      "skill": "Advanced skill level: Scored 20/20",
+      "rating": "4.5 client rating: Scored 18/20 (90% of max)",
+      "completeness": "90% profile completeness: Scored 9/10"
+    }
+  },
+  "metadata": {
+    "evaluated_at": "2023-12-01T10:30:00Z",
+    "evaluator_version": "1.0.0",
+    "processing_time_ms": 15
+  },
+  "audit_trail": [
+    {
+      "action": "evaluation_created",
+      "timestamp": "2023-12-01T10:30:00Z",
+      "user": "system"
+    }
+  ]
+}
